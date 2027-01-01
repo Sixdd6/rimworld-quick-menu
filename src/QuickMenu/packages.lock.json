@@ -10,9 +10,9 @@
       },
       "Lib.Harmony": {
         "type": "Direct",
-        "requested": "[3.0.0-rc.3, )",
-        "resolved": "3.0.0-rc.3",
-        "contentHash": "bW1UU49jqW9w5NxdTs7G+h7Nyi9FGs4cX4lHN3rP7+q62zwLk+cO4ypD/cRboAeq5jtgACt7u37o2KAE+O0RNg=="
+        "requested": "[3.0.0-rc.13, )",
+        "resolved": "3.0.0-rc.13",
+        "contentHash": "cC6zy0sYuhi7FTjKkNOq3rK7gvIP2ikNn8jipQg082nCKNDpH/+vLnENbcKDGFpw1SoxpHpeIDTwhNlCUfCJRQ=="
       },
       "quickmenu.core": {
         "type": "Project"
