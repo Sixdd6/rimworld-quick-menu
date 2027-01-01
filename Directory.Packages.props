@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Game references (compile-only) -->
-    <PackageVersion Include="Krafs.Rimworld.Ref" Version="1.7.4982-unstable" />
+    <PackageVersion Include="Krafs.Rimworld.Ref" Version="1.7.5041" />
     <PackageVersion Include="Lib.Harmony" Version="3.0.0-rc.3" />
     <!-- Tests -->
     <PackageVersion Include="xunit.v3" Version="4.0.2" />

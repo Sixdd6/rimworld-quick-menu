@@ -4,9 +4,9 @@
     "net10.0": {
       "Krafs.Rimworld.Ref": {
         "type": "Direct",
-        "requested": "[1.7.4982-unstable, )",
-        "resolved": "1.7.4982-unstable",
-        "contentHash": "63BPBf2Rl+rmQx+0kgX7wvUpshQ6XoF+moGczOJW3/ZKm6cFMv0hZ3mM3cQY1GCoQ3hu3pLnYqsC5pLNe33zxg=="
+        "requested": "[1.7.5041, )",
+        "resolved": "1.7.5041",
+        "contentHash": "wrxraP0rUsCfY1Xcm1799Z+1RohkmoTFYYBizXbjjDREKTxC4LVOUwNkuAwZv9wnIaCjYyo2maaY6BQ0X2Cm2g=="
       },
       "Lib.Harmony": {
         "type": "Direct",
